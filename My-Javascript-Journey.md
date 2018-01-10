@@ -1,7 +1,12 @@
+TESTING STUFF 
+RUBY STUFF (Khons)
+REDUX
+
+
 Front End Journey
 - [ ] **Level up on general Javascript**
-    * Eloquent Javascript
-    * Javascript Khons js
+    * [Eloquent Javascript](https://)
+    * [Javascript Khons js](https://)
     * [Codewars](https://www.codewars.com)
 
 - [ ] **Obey your git master**
@@ -20,7 +25,7 @@ Front End Journey
 - [x] **Learn model view controller (MVC)**
     * Artifact: [soon]
 
-- [ ] **Then api world, CURL, GETs & PUTs**
+- [ ] **Then API world, CURL, GETs & PUTs**
     * ...
 
 - [ ] **Learn Node**
@@ -38,6 +43,10 @@ Front End Journey
 - [x] **Then learn software testing**
     * It's useful as a career niche but also for general project inclusion
     * Link: [soon]
+    * Running tests: [Karma](https://)
+    * purpose? [Mocha] (with chai for assertion)
+    * chettah
+    * also enzyme for react
 
 - [x] **Then React**
     * Link: [soon]
