@@ -20,7 +20,7 @@ In 2018 I will gain the skills of a full stack web developer. This will be an in
     * Treehouse has a bunch of courses, and the key is practice.
         * https://github.com/hdngr/treehouse-gulp-basics.git
         * https://blog.udemy.com/git-tutorial-a-comprehensive-guide
-        * ...
+    * [interactive git branching](https://learngitbranching.js.org/)
 
 - [ ] **Learn Bash command line**
     * Why: Interface for nearly all dev work
@@ -47,6 +47,9 @@ In 2018 I will gain the skills of a full stack web developer. This will be an in
     * [Node Introduction](https://www.tutorialspoint.com/nodejs/nodejs_introduction.htm)
     * [Youtube](https://www.youtube.com/watch?v=U8XF6AFGqlc)
     * [Youtube - Express.js](https://www.youtube.com/watch?v=gnsO8-xJ8rs)
+    * [Udemy](https://www.udemy.com/home/my-courses/search/?q=node)
+    * [CodeFellows demo](https://github.com/codefellows/seattle-301d28/blob/master/07-nodejs-npm-express/demos/server.js)
+    * [Build an API](https://scotch.io/tutorials/build-a-restful-api-using-node-and-express-4)
 
 - [ ] **Learn a bit about SQL**
     * Why: Needed to retrieve data from any standard database
@@ -69,7 +72,7 @@ In 2018 I will gain the skills of a full stack web developer. This will be an in
 - [ ] **React.js and Flux**
     * Why: It's the most prominent front end framework for modern development
     * [CodeFellows Intro](https://www.codefellows.org/blog/why-react-a-deeper-look-into-facebooks-hit-framework)
-    * [Udemy Ract + Flux](https://www.udemy.com/react-flux)
+    * [Udemy Ract + Flux](https://www.udemy.com/home/my-courses/search/?q=react)
     * [Firebase + React](https://css-tricks.com/intro-firebase-react)
     * [Firebase + React](https://www.codementor.io/yurio/all-you-need-is-react-firebase-4v7g9p4kf)
 - [ ] **learn regex**
