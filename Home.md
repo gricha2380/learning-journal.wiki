@@ -5,6 +5,7 @@ In 2018 I will gain the skills of a full stack web developer. This will be an in
 - [ ] **Level up on general Javascript**
     * [Eloquent Javascript](http://eloquentjavascript.net)
     * [Javascript Koans](https://github.com/mrdavidlaing/javascript-koans)
+    * [ES6 crash course](https://www.udemy.com/es6-ecmascript-6-for-beginners/learn/v4/overview)
     * [Codewars](https://www.codewars.com)
 
 - [ ] **Learn Fundimentals of Software Testing**
