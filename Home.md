@@ -1,3 +1,5 @@
+# My Javascript Journey
+
 ## Main Focuses
 - [ ] **Level up on general Javascript**
     * [Eloquent Javascript](http://eloquentjavascript.net)
