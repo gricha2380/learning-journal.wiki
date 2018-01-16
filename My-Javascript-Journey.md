@@ -51,6 +51,7 @@
     * [Learn Ruby](https://teamtreehouse.com/library/topic:ruby)
     * [Ruby basics] (https://teamtreehouse.com/library/practice-ruby-on-rails-basics/upcoming)
     * [Ruby Koans](https://github.com/mrdavidlaing/javascript-koans)
+    * [Rails for Zombies] (http://railsforzombies.org/levels/1)
 
 - [x] **Learn Firebase**
     * Why: NoSQL databases are easy!
