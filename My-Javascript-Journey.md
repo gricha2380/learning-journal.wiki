@@ -6,9 +6,9 @@
 
 - [ ] **Learn Fundimentals of Software Testing**
     * [Karma test runner](https://karma-runner.github.io)
-    * [JS testing with Mocha & Chai] (https://teamtreehouse.com/library/javascript-unit-testing)
+    * [JS testing with Mocha & Chai](https://teamtreehouse.com/library/javascript-unit-testing)
     * learn about internal chettah
-    * [enzyme: react testing utility] (http://airbnb.io/enzyme/)
+    * [enzyme: react testing utility](http://airbnb.io/enzyme/)
 
 ## Supporting Concepts
 - [ ] **Obey your git master**
@@ -20,7 +20,7 @@
 
 - [ ] **Learn Bash command line**
     * Why: Interface for nearly all dev work
-    * [Link] (https://ryanstutorials.net/linuxtutorial/commandline.php)
+    * [Link](https://ryanstutorials.net/linuxtutorial/commandline.php)
 
 - [ ] **Learn Object Oriented Programming**
     * Focus on constructors, prototyping, inheritance, callbacks, self invoking functions
@@ -36,35 +36,35 @@
 
 - [ ] **Learn Node.js & Express.js**
     * Why? Will teach me to be full stack
-    * [Treehouse] (https://teamtreehouse.com/library/nodejs-basics-2)
-    * [Treehouse Node.js] (https://teamtreehouse.com/library/build-a-simple-dynamic-site-with-nodejs)
-    * [Treehouse Express] (https://teamtreehouse.com/library/build-a-rest-api-with-express)
-    * [Youtube] (https://www.youtube.com/watch?v=U8XF6AFGqlc)
-    * [Youtube - Express.js] (https://www.youtube.com/watch?v=gnsO8-xJ8rs)
+    * [Treehouse](https://teamtreehouse.com/library/nodejs-basics-2)
+    * [Treehouse Node.js](https://teamtreehouse.com/library/build-a-simple-dynamic-site-with-nodejs)
+    * [Treehouse Express](https://teamtreehouse.com/library/build-a-rest-api-with-express)
+    * [Youtube](https://www.youtube.com/watch?v=U8XF6AFGqlc)
+    * [Youtube - Express.js](https://www.youtube.com/watch?v=gnsO8-xJ8rs)
 
 - [ ] **Learn a bit about SQL**
     * Why: Needed to retrieve data from any standard database
-    * [SQLBot] (https://sqlbolt.com/)
+    * [SQLBot](https://sqlbolt.com/)
 
 - [ ] ** Learn Ruby **
     * Why: Socrata focus
     * [Learn Ruby](https://teamtreehouse.com/library/topic:ruby)
-    * [Ruby basics] (https://teamtreehouse.com/library/practice-ruby-on-rails-basics/upcoming)
+    * [Ruby basics](https://teamtreehouse.com/library/practice-ruby-on-rails-basics/upcoming)
     * [Ruby Koans](https://github.com/mrdavidlaing/javascript-koans)
-    * [Rails for Zombies] (http://railsforzombies.org/levels/1)
+    * [Rails for Zombies](http://railsforzombies.org/levels/1)
 
 - [x] **Learn Firebase**
     * Why: NoSQL databases are easy!
-    * [CSS Tricks] (https://css-tricks.com/intro-firebase-react)
-    * [Youtube Channel] (https://www.youtube.com/channel/UCP4bf6IHJJQehibu6ai__cg)
-    * [Youtube build an app] (https://www.youtube.com/watch?v=VTkM5BbnslU)
-    * artifacts: [blog] (http://gregorrichardson.com/blog/building-a-node-js-api-with-firebase-integration/)
+    * [CSS Tricks](https://css-tricks.com/intro-firebase-react)
+    * [Youtube Channel](https://www.youtube.com/channel/UCP4bf6IHJJQehibu6ai__cg)
+    * [Youtube build an app](https://www.youtube.com/watch?v=VTkM5BbnslU)
+    * artifacts: [My blog](http://gregorrichardson.com/blog/building-a-node-js-api-with-firebase-integration/)
 
 - [ ] **React.js and Flux**
     * Why: It's the most prominent front end framework for modern development
-    * [CodeFellows Intro] (https://www.codefellows.org/blog/why-react-a-deeper-look-into-facebooks-hit-framework)
-    * [Udemy Ract + Flux] (https://www.udemy.com/react-flux)
-    * [Firebase + React] (https://css-tricks.com/intro-firebase-react)
+    * [CodeFellows Intro](https://www.codefellows.org/blog/why-react-a-deeper-look-into-facebooks-hit-framework)
+    * [Udemy Ract + Flux](https://www.udemy.com/react-flux)
+    * [Firebase + React](https://css-tricks.com/intro-firebase-react)
 
 - [ ] **learn regex**
     * Why: It's useful in front end, back end and testing. And it'll be a fun game...
