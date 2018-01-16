@@ -7,6 +7,7 @@ In 2018 I will gain the skills of a full stack web developer. This will be an in
     * [Eloquent Javascript](http://eloquentjavascript.net)
     * [Javascript Koans](https://github.com/mrdavidlaing/javascript-koans)
     * [ES6 crash course](https://www.udemy.com/es6-ecmascript-6-for-beginners/learn/v4/overview)
+    * [JS Cheet Sheet](https://github.com/mbeaudru/modern-js-cheatsheet?utm_source=mybridge&utm_medium=blog&utm_campaign=read_more)
     * [Codewars](https://www.codewars.com)
 
 - [ ] **Learn Fundimentals of Software Testing**
@@ -14,10 +15,10 @@ In 2018 I will gain the skills of a full stack web developer. This will be an in
     * [Karma test runner](https://karma-runner.github.io)
     * [JS testing with Mocha & Chai](https://teamtreehouse.com/library/javascript-unit-testing)
     * learn about internal chettah
-    * [enzyme: react testing utility](http://airbnb.io/enzyme/)
+    * [enzyme: React testing utility](http://airbnb.io/enzyme/)
 
 ## Supporting Concepts
-- [ ] **Obey your git master**
+- [ ] **Learn advance git functionality**
     * Why: Used in almost every real world project
     * Treehouse has a bunch of courses, and the key is practice.
         * https://github.com/hdngr/treehouse-gulp-basics.git
@@ -31,8 +32,8 @@ In 2018 I will gain the skills of a full stack web developer. This will be an in
 - [ ] **Learn Object Oriented Programming**
     * Why: To build larger, more flexible applications
     * Focus on constructors, prototyping, inheritance, callbacks, self invoking functions
-    * [Treehouse] (https://teamtreehouse.com/library/objectoriented-javascript)
-    * GREAT Object Oriented code sample (stream graph): https://codepen.io/gricha2380/pen/vpgBVw
+    * [Treehouse Object Oriented Javascript](https://teamtreehouse.com/library/objectoriented-javascript)
+    * [GREAT Object Oriented code sample (stream graph)](https://codepen.io/gricha2380/pen/vpgBVw)
 
 - [x] **Learn model view controller (MVC)**
     * Why: Scalable seperation of code 
@@ -53,7 +54,7 @@ In 2018 I will gain the skills of a full stack web developer. This will be an in
 
 - [ ] **Learn a bit about SQL**
     * Why: Needed to retrieve data from any standard database
-    * [SQLBot](https://sqlbolt.com/)
+    * [Interactive SQLBot tutorial](https://sqlbolt.com/)
 
 - [ ] **Learn Ruby**
     * Why: Socrata focus
@@ -72,21 +73,22 @@ In 2018 I will gain the skills of a full stack web developer. This will be an in
 - [ ] **React.js and Flux**
     * Why: It's the most prominent front end framework for modern development
     * [CodeFellows Intro](https://www.codefellows.org/blog/why-react-a-deeper-look-into-facebooks-hit-framework)
-    * [Udemy Ract + Flux](https://www.udemy.com/home/my-courses/search/?q=react)
+    * [Udemy Learn React + Flux in 4 projects](https://www.udemy.com/home/my-courses/search/?q=react)
     * [Firebase + React](https://css-tricks.com/intro-firebase-react)
     * [Firebase + React](https://www.codementor.io/yurio/all-you-need-is-react-firebase-4v7g9p4kf)
-- [ ] **learn regex**
-    * Why: It's useful in front end, back end and testing. And it'll be a fun game...
+- [ ] **Regular Expressions**
+    * Why: Regex is useful in front end, back end and testing. And it'll be a fun game...
     * https://news.ycombinator.com/item?id=14976648
     * https://teamtreehouse.com/library/regular-expressions-in-javascript
+    * [Interactive Regex tutorial](https://regexone.com/)
 
-- [ ] **learn Chrome dev tools**
+- [ ] **learn Chrome Dev Tools**
     * Why: Powerful tools in the world's top browser
-    * discover-devtools.codeschool.com
-    * https://developers.google.com/web/tools/chrome-devtools/javascript/
+    * [Interactive dev tools code challenges](http://discover-devtools.codeschool.com)
+    * [Google dev tools Developer Guide](https://developers.google.com/web/tools/chrome-devtools/javascript/)
     * Soon: Youtube videos
 
-- [ ] **Learn Google analytics**
+- [ ] **Learn Google Analytics**
     * Why: Every business and project can benefit from it's tools
     * https://teamtreehouse.com/library/how-to-use-google-analytics
     * Soon: Youtube videos
