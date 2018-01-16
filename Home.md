@@ -42,6 +42,8 @@ In 2018 I will gain the skills of a full stack web developer. This will be an in
     * [Treehouse](https://teamtreehouse.com/library/nodejs-basics-2)
     * [Treehouse Node.js](https://teamtreehouse.com/library/build-a-simple-dynamic-site-with-nodejs)
     * [Treehouse Express](https://teamtreehouse.com/library/build-a-rest-api-with-express)
+    * [Node Beginner Book](https://www.nodebeginner.org/)
+    * [Node Introduction](https://www.tutorialspoint.com/nodejs/nodejs_introduction.htm)
     * [Youtube](https://www.youtube.com/watch?v=U8XF6AFGqlc)
     * [Youtube - Express.js](https://www.youtube.com/watch?v=gnsO8-xJ8rs)
 
@@ -68,7 +70,7 @@ In 2018 I will gain the skills of a full stack web developer. This will be an in
     * [CodeFellows Intro](https://www.codefellows.org/blog/why-react-a-deeper-look-into-facebooks-hit-framework)
     * [Udemy Ract + Flux](https://www.udemy.com/react-flux)
     * [Firebase + React](https://css-tricks.com/intro-firebase-react)
-
+    * [Firebase + React](https://www.codementor.io/yurio/all-you-need-is-react-firebase-4v7g9p4kf)
 - [ ] **learn regex**
     * Why: It's useful in front end, back end and testing. And it'll be a fun game...
     * https://news.ycombinator.com/item?id=14976648
