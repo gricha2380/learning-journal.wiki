@@ -26,7 +26,7 @@ In 2018 I will gain the skills of a full stack web developer. This will be an in
 
 - [ ] **Learn Bash command line**
     * Why: Interface for nearly all dev tooling
-    * [Link](https://ryanstutorials.net/linuxtutorial/commandline.php)
+    * [CLI Intro](https://ryanstutorials.net/linuxtutorial/commandline.php)
 
 - [ ] **Learn Object Oriented Programming**
     * Why: To build larger, more flexible applications
