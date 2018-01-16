@@ -3,12 +3,14 @@ In 2018 I will gain the skills of a full stack web developer. This will be an in
 
 ## Main Focuses
 - [ ] **Level up on general Javascript**
+    * Why: Javascript ain't going nowhere.
     * [Eloquent Javascript](http://eloquentjavascript.net)
     * [Javascript Koans](https://github.com/mrdavidlaing/javascript-koans)
     * [ES6 crash course](https://www.udemy.com/es6-ecmascript-6-for-beginners/learn/v4/overview)
     * [Codewars](https://www.codewars.com)
 
 - [ ] **Learn Fundimentals of Software Testing**
+    * Why: To scale my own software and to find my role in the industry
     * [Karma test runner](https://karma-runner.github.io)
     * [JS testing with Mocha & Chai](https://teamtreehouse.com/library/javascript-unit-testing)
     * learn about internal chettah
@@ -23,23 +25,21 @@ In 2018 I will gain the skills of a full stack web developer. This will be an in
     * [interactive git branching](https://learngitbranching.js.org/)
 
 - [ ] **Learn Bash command line**
-    * Why: Interface for nearly all dev work
+    * Why: Interface for nearly all dev tooling
     * [Link](https://ryanstutorials.net/linuxtutorial/commandline.php)
 
 - [ ] **Learn Object Oriented Programming**
+    * Why: To build larger, more flexible applications
     * Focus on constructors, prototyping, inheritance, callbacks, self invoking functions
     * [Treehouse] (https://teamtreehouse.com/library/objectoriented-javascript)
     * GREAT Object Oriented code sample (stream graph): https://codepen.io/gricha2380/pen/vpgBVw
 
 - [x] **Learn model view controller (MVC)**
+    * Why: Scalable seperation of code 
     * Artifact: [soon]
 
-- [ ] **Then REST APIs**
-    * Get better at using Postman
-    * Learn about all common REST verbs
-
 - [ ] **Learn Node.js & Express.js**
-    * Why? Will teach me to be full stack
+    * Why: Flexible tools for building RESTful APIs
     * [Treehouse](https://teamtreehouse.com/library/nodejs-basics-2)
     * [Treehouse Node.js](https://teamtreehouse.com/library/build-a-simple-dynamic-site-with-nodejs)
     * [Treehouse Express](https://teamtreehouse.com/library/build-a-rest-api-with-express)
@@ -55,7 +55,7 @@ In 2018 I will gain the skills of a full stack web developer. This will be an in
     * Why: Needed to retrieve data from any standard database
     * [SQLBot](https://sqlbolt.com/)
 
-- [ ] ** Learn Ruby **
+- [ ] **Learn Ruby**
     * Why: Socrata focus
     * [Learn Ruby](https://teamtreehouse.com/library/topic:ruby)
     * [Ruby basics](https://teamtreehouse.com/library/practice-ruby-on-rails-basics/upcoming)
@@ -80,9 +80,13 @@ In 2018 I will gain the skills of a full stack web developer. This will be an in
     * https://news.ycombinator.com/item?id=14976648
     * https://teamtreehouse.com/library/regular-expressions-in-javascript
 
-- [ ] **learn chrome dev tools**
+- [ ] **learn Chrome dev tools**
+    * Why: Powerful tools in the world's top browser
     * discover-devtools.codeschool.com
     * https://developers.google.com/web/tools/chrome-devtools/javascript/
+    * Soon: Youtube videos
 
 - [ ] **Learn Google analytics**
+    * Why: Every business and project can benefit from it's tools
     * https://teamtreehouse.com/library/how-to-use-google-analytics
+    * Soon: Youtube videos
