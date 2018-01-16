@@ -1,4 +1,5 @@
 # My Javascript Journey
+In 2018 I will gain the skills of a full stack web developer. This will be an intentional, structured journey and I will hold myself accountable as I reach towards the goals outlined below. 
 
 ## Main Focuses
 - [ ] **Level up on general Javascript**
